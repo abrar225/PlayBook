@@ -1,0 +1,781 @@
+[
+  {
+    "id": "section-portfolio-collage",
+    "title": "Threaded prints",
+    "kind": "section",
+    "key": "portfolio-collage",
+    "group": "sections",
+    "category": "Portfolio heroes",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Explore a pannable wall of framed prints with a keyboard-accessible lightbox.",
+    "url": "https://supply.madebyoversight.com/sections/portfolio-collage",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Collage"
+    ],
+    "reference": "Collage"
+  },
+  {
+    "id": "section-signal",
+    "title": "Field signal",
+    "kind": "section",
+    "key": "signal",
+    "group": "botany",
+    "category": "Scroll stories",
+    "source": "Oversight studies",
+    "tech": "Canvas 2D + DOM",
+    "interaction": "Scroll",
+    "difficulty": "Intermediate",
+    "desc": "Build a landscape silhouette out of moving point samples.",
+    "url": "https://supply.madebyoversight.com/sections/signal",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Signal & Soil"
+    ],
+    "reference": "Signal & Soil"
+  },
+  {
+    "id": "section-condensation",
+    "title": "Glasshouse",
+    "kind": "section",
+    "key": "condensation",
+    "group": "botany",
+    "category": "Scroll stories",
+    "source": "Oversight studies",
+    "tech": "Canvas 2D + DOM",
+    "interaction": "Scroll",
+    "difficulty": "Intermediate",
+    "desc": "Wipe a misted glass pane to reveal branches behind its window grid.",
+    "url": "https://supply.madebyoversight.com/sections/condensation",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Condensation"
+    ],
+    "reference": "Condensation"
+  },
+  {
+    "id": "section-transmission",
+    "title": "Flower signal",
+    "kind": "section",
+    "key": "transmission",
+    "group": "botany",
+    "category": "Scroll stories",
+    "source": "Oversight studies",
+    "tech": "Canvas 2D + DOM",
+    "interaction": "Scroll",
+    "difficulty": "Intermediate",
+    "desc": "Build a flower from a changing field of ASCII characters.",
+    "url": "https://supply.madebyoversight.com/sections/transmission",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Transmission"
+    ],
+    "reference": "Transmission"
+  },
+  {
+    "id": "section-florilegium",
+    "title": "Bloom index",
+    "kind": "section",
+    "key": "florilegium",
+    "group": "botany",
+    "category": "Scroll stories",
+    "source": "Oversight studies",
+    "tech": "Canvas 2D + DOM",
+    "interaction": "Scroll",
+    "difficulty": "Intermediate",
+    "desc": "Move through a sequence of flower studies with a progressing time readout.",
+    "url": "https://supply.madebyoversight.com/sections/florilegium",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Florilegium"
+    ],
+    "reference": "Florilegium"
+  },
+  {
+    "id": "section-joiner",
+    "title": "Contact print",
+    "kind": "section",
+    "key": "joiner",
+    "group": "botany",
+    "category": "Scroll stories",
+    "source": "Oversight studies",
+    "tech": "Canvas 2D + DOM",
+    "interaction": "Scroll",
+    "difficulty": "Intermediate",
+    "desc": "Assemble offset photographic tiles into a continuous landscape.",
+    "url": "https://supply.madebyoversight.com/sections/joiner",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Joiner"
+    ],
+    "reference": "Joiner"
+  },
+  {
+    "id": "section-portfolio-vinyl",
+    "title": "Needle & groove",
+    "kind": "section",
+    "key": "portfolio-vinyl",
+    "group": "sections",
+    "category": "Portfolio heroes",
+    "source": "Oversight studies",
+    "tech": "Canvas 2D + DOM",
+    "interaction": "Direct input",
+    "difficulty": "Advanced",
+    "desc": "Start a generated rhythm and drag the record to scratch its phase.",
+    "url": "https://supply.madebyoversight.com/sections/portfolio-vinyl",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Vinyl"
+    ],
+    "reference": "Vinyl"
+  },
+  {
+    "id": "section-cyanotype",
+    "title": "Sun print",
+    "kind": "section",
+    "key": "cyanotype",
+    "group": "botany",
+    "category": "Scroll stories",
+    "source": "Oversight studies",
+    "tech": "Canvas 2D + DOM",
+    "interaction": "Scroll",
+    "difficulty": "Intermediate",
+    "desc": "Progressively expose a blue botanical print on a sheet of paper.",
+    "url": "https://supply.madebyoversight.com/sections/cyanotype",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Cyanotype"
+    ],
+    "reference": "Cyanotype"
+  },
+  {
+    "id": "section-prompt-parlor",
+    "title": "Character desk",
+    "kind": "section",
+    "key": "prompt-parlor",
+    "group": "sections",
+    "category": "Interactive heroes",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Choose one of three characters and type a message to receive a local scripted reply.",
+    "url": "https://supply.madebyoversight.com/sections/prompt-parlor",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Parlor"
+    ],
+    "reference": "Parlor"
+  },
+  {
+    "id": "section-rootsong",
+    "title": "Root system",
+    "kind": "section",
+    "key": "rootsong",
+    "group": "botany",
+    "category": "Scroll stories",
+    "source": "Oversight studies",
+    "tech": "Canvas 2D + DOM",
+    "interaction": "Scroll",
+    "difficulty": "Intermediate",
+    "desc": "Grow a branching root drawing down the page beside an editorial title.",
+    "url": "https://supply.madebyoversight.com/sections/rootsong",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Rootsong"
+    ],
+    "reference": "Rootsong"
+  },
+  {
+    "id": "section-prompt-horizon",
+    "title": "Forecast horizon",
+    "kind": "section",
+    "key": "prompt-horizon",
+    "group": "sections",
+    "category": "Interactive heroes",
+    "source": "Oversight studies",
+    "tech": "Canvas 2D + DOM",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Load a small local CSV series to draw a trend and a simple linear projection.",
+    "url": "https://supply.madebyoversight.com/sections/prompt-horizon",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Horizon"
+    ],
+    "reference": "Horizon"
+  },
+  {
+    "id": "section-herbarium",
+    "title": "Pressed archive",
+    "kind": "section",
+    "key": "herbarium",
+    "group": "botany",
+    "category": "Scroll stories",
+    "source": "Oversight studies",
+    "tech": "Canvas 2D + DOM",
+    "interaction": "Scroll",
+    "difficulty": "Intermediate",
+    "desc": "Bring layered field prints from a loose pile into an ordered collection.",
+    "url": "https://supply.madebyoversight.com/sections/herbarium",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Herbarium"
+    ],
+    "reference": "Herbarium"
+  },
+  {
+    "id": "section-evergrid-home-product-showcase-01",
+    "title": "Collection overview",
+    "kind": "section",
+    "key": "evergrid-home-product-showcase-01",
+    "group": "sections",
+    "category": "Showcases",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Explore adjoining media panels around a featured collection.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-home-product-showcase-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Home — Product Showcase 01"
+    ],
+    "reference": "Home — Product Showcase 01"
+  },
+  {
+    "id": "section-pricing-studio",
+    "title": "Studio availability",
+    "kind": "section",
+    "key": "pricing-studio",
+    "group": "sections",
+    "category": "Pricing",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Reserve a place in a studio plan and release it to restore availability.",
+    "url": "https://supply.madebyoversight.com/sections/pricing-studio",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Studio"
+    ],
+    "reference": "Studio"
+  },
+  {
+    "id": "section-pricing-choice",
+    "title": "Plan selector",
+    "kind": "section",
+    "key": "pricing-choice",
+    "group": "sections",
+    "category": "Pricing",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Select a plan to unfold its description and update a running total.",
+    "url": "https://supply.madebyoversight.com/sections/pricing-choice",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Choice"
+    ],
+    "reference": "Choice"
+  },
+  {
+    "id": "section-prompt-murmur",
+    "title": "Resonance",
+    "kind": "section",
+    "key": "prompt-murmur",
+    "group": "sections",
+    "category": "Interactive heroes",
+    "source": "Oversight studies",
+    "tech": "Canvas 2D + DOM",
+    "interaction": "Direct input",
+    "difficulty": "Advanced",
+    "desc": "Animate an orb from a local microphone signal or a generated demonstration pulse.",
+    "url": "https://supply.madebyoversight.com/sections/prompt-murmur",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Murmur"
+    ],
+    "reference": "Murmur"
+  },
+  {
+    "id": "section-evergrid-product-integrations-01",
+    "title": "Connections",
+    "kind": "section",
+    "key": "evergrid-product-integrations-01",
+    "group": "sections",
+    "category": "Integrations",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Select an integration to inspect its local connection details.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-product-integrations-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Product — Integrations 01"
+    ],
+    "reference": "Product — Integrations 01"
+  },
+  {
+    "id": "section-portfolio-folio",
+    "title": "Bound folio",
+    "kind": "section",
+    "key": "portfolio-folio",
+    "group": "sections",
+    "category": "Portfolio heroes",
+    "source": "Oversight studies",
+    "tech": "Canvas 2D + DOM",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Turn a magazine spread with an illustrated plate and a page curl.",
+    "url": "https://supply.madebyoversight.com/sections/portfolio-folio",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Folio"
+    ],
+    "reference": "Folio"
+  },
+  {
+    "id": "section-pricing-license",
+    "title": "Seat calculator",
+    "kind": "section",
+    "key": "pricing-license",
+    "group": "sections",
+    "category": "Pricing",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Change the team size to compare three calculated licence prices.",
+    "url": "https://supply.madebyoversight.com/sections/pricing-license",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "License"
+    ],
+    "reference": "License"
+  },
+  {
+    "id": "section-phototropism",
+    "title": "Toward the sun",
+    "kind": "section",
+    "key": "phototropism",
+    "group": "botany",
+    "category": "Scroll stories",
+    "source": "Oversight studies",
+    "tech": "Canvas 2D + DOM",
+    "interaction": "Scroll",
+    "difficulty": "Intermediate",
+    "desc": "Bend a row of delicate stems toward a moving point of light.",
+    "url": "https://supply.madebyoversight.com/sections/phototropism",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Phototropism"
+    ],
+    "reference": "Phototropism"
+  },
+  {
+    "id": "section-evergrid-home-hero-01",
+    "title": "Studio overview",
+    "kind": "section",
+    "key": "evergrid-home-hero-01",
+    "group": "sections",
+    "category": "Landing heroes",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Introduce a field dashboard beneath the headline and open its report.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-home-hero-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Home — Hero 01"
+    ],
+    "reference": "Home — Hero 01"
+  },
+  {
+    "id": "section-pigment",
+    "title": "Pigment study",
+    "kind": "section",
+    "key": "pigment",
+    "group": "botany",
+    "category": "Scroll stories",
+    "source": "Oversight studies",
+    "tech": "Canvas 2D + DOM",
+    "interaction": "Scroll",
+    "difficulty": "Intermediate",
+    "desc": "Scatter granular pigment into marks that change as the chapter progresses.",
+    "url": "https://supply.madebyoversight.com/sections/pigment",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Pigment"
+    ],
+    "reference": "Pigment"
+  },
+  {
+    "id": "section-evergrid-pricing-pricing-01",
+    "title": "Membership tiers",
+    "kind": "section",
+    "key": "evergrid-pricing-pricing-01",
+    "group": "sections",
+    "category": "Pricing",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Compare three tiers and select a billing period and plan.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-pricing-pricing-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Pricing — Pricing 01"
+    ],
+    "reference": "Pricing — Pricing 01"
+  },
+  {
+    "id": "section-evergrid-home-features-01",
+    "title": "Studio services",
+    "kind": "section",
+    "key": "evergrid-home-features-01",
+    "group": "sections",
+    "category": "Feature sections",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Switch a feature description beside an asymmetrical image mosaic.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-home-features-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Home — Features 01"
+    ],
+    "reference": "Home — Features 01"
+  },
+  {
+    "id": "section-evergrid-home-features-02",
+    "title": "Field instruments",
+    "kind": "section",
+    "key": "evergrid-home-features-02",
+    "group": "sections",
+    "category": "Feature sections",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Pair two illustrated instrument panels with explanatory feature copy.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-home-features-02",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Home — Features 02"
+    ],
+    "reference": "Home — Features 02"
+  },
+  {
+    "id": "section-evergrid-about-us-team-01",
+    "title": "People index",
+    "kind": "section",
+    "key": "evergrid-about-us-team-01",
+    "group": "sections",
+    "category": "Team & careers",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Reveal profile notes in a six-person editorial grid.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-about-us-team-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "About Us — Team 01"
+    ],
+    "reference": "About Us — Team 01"
+  },
+  {
+    "id": "section-evergrid-case-studies-use-cases-01",
+    "title": "Project outcomes",
+    "kind": "section",
+    "key": "evergrid-case-studies-use-cases-01",
+    "group": "sections",
+    "category": "Case studies",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Explore six illustrated case files and open their measured outcomes.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-case-studies-use-cases-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Case Studies — Use Cases 01"
+    ],
+    "reference": "Case Studies — Use Cases 01"
+  },
+  {
+    "id": "section-evergrid-blog-blog-01",
+    "title": "Field journal",
+    "kind": "section",
+    "key": "evergrid-blog-blog-01",
+    "group": "sections",
+    "category": "Editorial sections",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Browse six stories and expand an article summary.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-blog-blog-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Blog — Blog 01"
+    ],
+    "reference": "Blog — Blog 01"
+  },
+  {
+    "id": "section-evergrid-home-use-cases-01",
+    "title": "Industry studies",
+    "kind": "section",
+    "key": "evergrid-home-use-cases-01",
+    "group": "sections",
+    "category": "Case studies",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Open an industry example from three illustrated vertical cards.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-home-use-cases-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Home — Use Cases 01"
+    ],
+    "reference": "Home — Use Cases 01"
+  },
+  {
+    "id": "section-evergrid-contact-contact-01",
+    "title": "Contact form",
+    "kind": "section",
+    "key": "evergrid-contact-contact-01",
+    "group": "sections",
+    "category": "Forms",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Validate a local contact draft and preview the submitted fields.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-contact-contact-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Contact — Contact 01"
+    ],
+    "reference": "Contact — Contact 01"
+  },
+  {
+    "id": "section-evergrid-blog-hero-01",
+    "title": "Featured dispatch",
+    "kind": "section",
+    "key": "evergrid-blog-hero-01",
+    "group": "sections",
+    "category": "Editorial sections",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Introduce a featured journal entry with a wide image and a reading view.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-blog-hero-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Blog — Hero 01"
+    ],
+    "reference": "Blog — Hero 01"
+  },
+  {
+    "id": "section-evergrid-home-footer-01",
+    "title": "Colophon",
+    "kind": "section",
+    "key": "evergrid-home-footer-01",
+    "group": "sections",
+    "category": "Footers",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Navigate between contact, credits and studio information in a dark colophon.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-home-footer-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Home — Footer 01"
+    ],
+    "reference": "Home — Footer 01"
+  },
+  {
+    "id": "section-evergrid-about-us-other-01",
+    "title": "Open positions",
+    "kind": "section",
+    "key": "evergrid-about-us-other-01",
+    "group": "sections",
+    "category": "Team & careers",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Open a role to read its location and responsibilities.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-about-us-other-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "About Us — Other 01"
+    ],
+    "reference": "About Us — Other 01"
+  },
+  {
+    "id": "section-evergrid-product-hero-01",
+    "title": "Product overview",
+    "kind": "section",
+    "key": "evergrid-product-hero-01",
+    "group": "sections",
+    "category": "Landing heroes",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Introduce a dashboard in a dark hero and open the summary panel.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-product-hero-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Product — Hero 01"
+    ],
+    "reference": "Product — Hero 01"
+  },
+  {
+    "id": "section-evergrid-home-cta-01",
+    "title": "Closing invitation",
+    "kind": "section",
+    "key": "evergrid-home-cta-01",
+    "group": "sections",
+    "category": "Calls to action",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Open an inquiry form from a photographic end section.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-home-cta-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Home — CTA 01"
+    ],
+    "reference": "Home — CTA 01"
+  },
+  {
+    "id": "section-evergrid-about-us-features-01",
+    "title": "Field methods",
+    "kind": "section",
+    "key": "evergrid-about-us-features-01",
+    "group": "sections",
+    "category": "Feature sections",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Pair a sequence of image plates with numbered field methods.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-about-us-features-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "About Us — Features 01"
+    ],
+    "reference": "About Us — Features 01"
+  },
+  {
+    "id": "section-evergrid-about-us-features-02",
+    "title": "Impact in figures",
+    "kind": "section",
+    "key": "evergrid-about-us-features-02",
+    "group": "sections",
+    "category": "Feature sections",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Place a large impact metric opposite an image panel on a dark ground.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-about-us-features-02",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "About Us — Features 02"
+    ],
+    "reference": "About Us — Features 02"
+  },
+  {
+    "id": "section-evergrid-product-how-it-works-01",
+    "title": "Three-step process",
+    "kind": "section",
+    "key": "evergrid-product-how-it-works-01",
+    "group": "sections",
+    "category": "Process sections",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Move between a three-step collection, analysis and reporting workflow.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-product-how-it-works-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Product — How It Works 01"
+    ],
+    "reference": "Product — How It Works 01"
+  },
+  {
+    "id": "section-evergrid-home-navigation-01",
+    "title": "Studio navigation",
+    "kind": "section",
+    "key": "evergrid-home-navigation-01",
+    "group": "sections",
+    "category": "Navigation",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Use the responsive navigation to switch between local content panels.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-home-navigation-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Home — Navigation 01"
+    ],
+    "reference": "Home — Navigation 01"
+  },
+  {
+    "id": "section-evergrid-product-features-01",
+    "title": "Instrument details",
+    "kind": "section",
+    "key": "evergrid-product-features-01",
+    "group": "sections",
+    "category": "Feature sections",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Compare the inputs and outputs of two studio instruments.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-product-features-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Product — Features 01"
+    ],
+    "reference": "Product — Features 01"
+  },
+  {
+    "id": "section-evergrid-home-faq-01",
+    "title": "Questions",
+    "kind": "section",
+    "key": "evergrid-home-faq-01",
+    "group": "sections",
+    "category": "FAQ",
+    "source": "Oversight studies",
+    "tech": "HTML + CSS + JS",
+    "interaction": "Direct input",
+    "difficulty": "Intermediate",
+    "desc": "Expand and collapse accessible answers in a vertically ruled list.",
+    "url": "https://supply.madebyoversight.com/sections/evergrid-home-faq-01",
+    "license": "Original Playbook implementation and artwork. Oversight reference only.",
+    "aliases": [
+      "Home — FAQ 01"
+    ],
+    "reference": "Home — FAQ 01"
+  }
+]

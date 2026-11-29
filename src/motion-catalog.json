@@ -1,0 +1,1388 @@
+[
+  {
+    "id": "motion-3d-orbit-gallery",
+    "title": "3D Orbit Gallery",
+    "kind": "motion",
+    "key": "orbit",
+    "group": "gallery",
+    "category": "3D & spatial",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Arrange upright poster planes around a central form. The rear half of the ring passes behind it.",
+    "reference": "Video-99221.mp4 · 2.00–3.97s · 3D Orbit Gallery",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "3D Orbit Gallery"
+    ]
+  },
+  {
+    "id": "motion-3d-product-tumbling",
+    "title": "3D Product Tumbling",
+    "kind": "motion",
+    "key": "tumble",
+    "group": "space",
+    "category": "3D & spatial",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Tumble a bright package end over end while the camera holds its composition.",
+    "reference": "Video-95291.mp4 · 3.33–5.23s · Juicylads",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Juicylads"
+    ]
+  },
+  {
+    "id": "motion-multi-axis-object-rotation",
+    "title": "Multi-Axis Object Rotation",
+    "kind": "motion",
+    "key": "axes",
+    "group": "space",
+    "category": "3D & spatial",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Turn the printed package around its long axis while rolling it around a second axis.",
+    "reference": "Video-95291.mp4 · 3.33–5.23s · Juicylads",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Juicylads"
+    ]
+  },
+  {
+    "id": "motion-isometric-3d-environment",
+    "title": "Isometric 3D Environment",
+    "kind": "motion",
+    "key": "iso",
+    "group": "space",
+    "category": "3D & spatial",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "View the tree, pitched roofs and ground plane from an oblique overhead camera.",
+    "reference": "Video-95291.mp4 · 7.83–9.20s · Lanternwick",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Lanternwick"
+    ]
+  },
+  {
+    "id": "motion-low-poly-interactive-world",
+    "title": "Low-Poly Interactive World",
+    "kind": "motion",
+    "key": "world",
+    "group": "space",
+    "category": "3D & spatial",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Steer the viewpoint across a faceted landscape with moving wind turbines.",
+    "reference": "Video-95291.mp4 · 0.00–1.93s · 3D landscape",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "3D landscape"
+    ]
+  },
+  {
+    "id": "motion-3d-camera-fly-through",
+    "title": "3D Camera Fly-through",
+    "kind": "motion",
+    "key": "fly",
+    "group": "space",
+    "category": "3D & spatial",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Travel over a ridgeline. Near facets cross the frame faster than the distant turbines.",
+    "reference": "Video-95291.mp4 · 0.00–1.93s · 3D landscape",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "3D landscape"
+    ]
+  },
+  {
+    "id": "motion-camera-orbit-animation",
+    "title": "Camera Orbit Animation",
+    "kind": "motion",
+    "key": "orbit",
+    "group": "space",
+    "category": "3D & spatial",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Rotate the camera around a small architectural ensemble while keeping the center in view.",
+    "reference": "Video-13065.mp4 · 12.93–14.80s · michelangelus.studiogusto.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "michelangelus.studiogusto.com"
+    ]
+  },
+  {
+    "id": "motion-cinematic-camera-push-in",
+    "title": "Cinematic Camera Push-in",
+    "kind": "motion",
+    "key": "push",
+    "group": "space",
+    "category": "3D & spatial",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Push toward a monitor in a room until the screen fills the composition.",
+    "reference": "Video-70637.mp4 · 11.77–13.07s · digitalpanda.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "digitalpanda.com"
+    ]
+  },
+  {
+    "id": "motion-spatial-parallax",
+    "title": "Spatial Parallax",
+    "kind": "motion",
+    "key": "parallax",
+    "group": "space",
+    "category": "3D & spatial",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Move between staggered rows of trees and watch the change in apparent speed with distance.",
+    "reference": "Video-95291.mp4 · 0.00–1.93s · 3D landscape",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "3D landscape"
+    ]
+  },
+  {
+    "id": "motion-3d-diorama-navigation",
+    "title": "3D Diorama Navigation",
+    "kind": "motion",
+    "key": "diorama",
+    "group": "space",
+    "category": "3D & spatial",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Navigate between the model room and its desk by moving the camera target.",
+    "reference": "Video-70637.mp4 · 11.77–13.07s · digitalpanda.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "digitalpanda.com"
+    ]
+  },
+  {
+    "id": "motion-3d-architectural-animation",
+    "title": "3D Architectural Animation",
+    "kind": "motion",
+    "key": "architecture",
+    "group": "space",
+    "category": "3D & spatial",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Rotate a sculptural stair and arch ensemble in a two-tone palette.",
+    "reference": "Video-13065.mp4 · 12.93–14.80s · michelangelus.studiogusto.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "michelangelus.studiogusto.com"
+    ]
+  },
+  {
+    "id": "motion-floating-3d-object",
+    "title": "Floating 3D Object",
+    "kind": "motion",
+    "key": "float",
+    "group": "space",
+    "category": "3D & spatial",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Suspend a cube above its shadow and oscillate its elevation while it turns.",
+    "reference": "Video-13065.mp4 · 6.23–8.10s · nexplayground.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "nexplayground.com"
+    ]
+  },
+  {
+    "id": "motion-vehicle-path-animation",
+    "title": "Vehicle Path Animation",
+    "kind": "motion",
+    "key": "vehicle",
+    "group": "space",
+    "category": "3D & spatial",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Follow a small vehicle around a curved road inset into a terrain tile.",
+    "reference": "Video-70637.mp4 · 5.30–6.63s · Expedia Route 66",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Expedia Route 66"
+    ]
+  },
+  {
+    "id": "motion-3d-camera-follow",
+    "title": "3D Camera Follow",
+    "kind": "motion",
+    "key": "follow",
+    "group": "space",
+    "category": "3D & spatial",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Track the moving vehicle while the environment slides under the camera.",
+    "reference": "Video-70637.mp4 · 5.30–6.63s · Expedia Route 66",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Expedia Route 66"
+    ]
+  },
+  {
+    "id": "motion-ambient-environmental-animation",
+    "title": "Ambient Environmental Animation",
+    "kind": "motion",
+    "key": "ambient",
+    "group": "space",
+    "category": "3D & spatial",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Keep the camera mostly still as turbines rotate above a low-poly field.",
+    "reference": "Video-95291.mp4 · 0.00–1.93s · 3D landscape",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "3D landscape"
+    ]
+  },
+  {
+    "id": "motion-curved-image-carousel",
+    "title": "Curved Image Carousel",
+    "kind": "motion",
+    "key": "curved",
+    "group": "gallery",
+    "category": "Galleries & carousels",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Advance a row of upright posters along a shallow arc, tilting the outer posters away.",
+    "reference": "Video-99221.mp4 · 3.97–5.90s · Curved Image Carousel",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Curved Image Carousel"
+    ]
+  },
+  {
+    "id": "motion-infinity-loop-image-carousel",
+    "title": "Infinity Loop Image Carousel",
+    "kind": "motion",
+    "key": "infinity",
+    "group": "gallery",
+    "category": "Galleries & carousels",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Circulate artworks around a closed figure-eight path without a visible seam.",
+    "reference": "Video-95291.mp4 · 9.20–11.20s · Kringle",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Kringle"
+    ]
+  },
+  {
+    "id": "motion-m-bius-like-ribbon-gallery",
+    "title": "Möbius-like Ribbon Gallery",
+    "kind": "motion",
+    "key": "ribbon",
+    "group": "gallery",
+    "category": "Galleries & carousels",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Twist the image planes through a half turn as they travel around the loop.",
+    "reference": "Video-95291.mp4 · 9.20–11.20s · Kringle",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Kringle"
+    ]
+  },
+  {
+    "id": "motion-cylindrical-image-gallery",
+    "title": "Cylindrical Image Gallery",
+    "kind": "motion",
+    "key": "cylinder",
+    "group": "gallery",
+    "category": "Galleries & carousels",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Wrap the image planes around a rotating vertical cylinder.",
+    "reference": "Video-99221.mp4 · 2.00–3.97s · 3D Orbit Gallery",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "3D Orbit Gallery"
+    ]
+  },
+  {
+    "id": "motion-3d-perspective-grid-gallery",
+    "title": "3D Perspective Grid Gallery",
+    "kind": "motion",
+    "key": "grid",
+    "group": "gallery",
+    "category": "Galleries & carousels",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Tilt a dense image grid back in space and pass through its rows.",
+    "reference": "Video-13065.mp4 · 11.37–12.93s · labs.griflan.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "labs.griflan.com"
+    ]
+  },
+  {
+    "id": "motion-depth-based-image-gallery",
+    "title": "Depth-Based Image Gallery",
+    "kind": "motion",
+    "key": "depth",
+    "group": "gallery",
+    "category": "Galleries & carousels",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Move successive images forward from a vanishing point.",
+    "reference": "Video-13065.mp4 · 11.37–12.93s · labs.griflan.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "labs.griflan.com"
+    ]
+  },
+  {
+    "id": "motion-immersive-thumbnail-wall",
+    "title": "Immersive Thumbnail Wall",
+    "kind": "motion",
+    "key": "wall",
+    "group": "gallery",
+    "category": "Galleries & carousels",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Pan across a deep thumbnail wall that continues beyond the stage edges.",
+    "reference": "Video-13065.mp4 · 11.37–12.93s · labs.griflan.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "labs.griflan.com"
+    ]
+  },
+  {
+    "id": "motion-stacked-project-carousel",
+    "title": "Stacked Project Carousel",
+    "kind": "motion",
+    "key": "stack",
+    "group": "gallery",
+    "category": "Galleries & carousels",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Exchange the leading print with the next one while trailing prints change scale.",
+    "reference": "Video-13065.mp4 · 4.77–6.23s · auge-xp.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "auge-xp.com"
+    ]
+  },
+  {
+    "id": "motion-3d-bookshelf-carousel",
+    "title": "3D Bookshelf Carousel",
+    "kind": "motion",
+    "key": "books",
+    "group": "gallery",
+    "category": "Galleries & carousels",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Tilt the books toward the viewer and bring a selected cover forward from the row.",
+    "reference": "Video-70637.mp4 · 3.60–5.30s · stripe.press",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "stripe.press"
+    ]
+  },
+  {
+    "id": "motion-interactive-polaroid-gallery",
+    "title": "Interactive Polaroid Gallery",
+    "kind": "motion",
+    "key": "polaroid",
+    "group": "gallery",
+    "category": "Galleries & carousels",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Scatter bordered prints on a board. Select one to lift and turn it.",
+    "reference": "Video-70637.mp4 · 6.63–8.30s · thomasgertenbach.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "thomasgertenbach.com"
+    ]
+  },
+  {
+    "id": "motion-animated-cutout-collage",
+    "title": "Animated Cutout Collage",
+    "kind": "motion",
+    "key": "collage",
+    "group": "gallery",
+    "category": "Galleries & carousels",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Translate overlapping cutout silhouettes in opposing directions.",
+    "reference": "Video-70637.mp4 · 2.23–3.60s · cuetone.co.nz",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "cuetone.co.nz"
+    ]
+  },
+  {
+    "id": "motion-interactive-sticker-canvas",
+    "title": "Interactive Sticker Canvas",
+    "kind": "motion",
+    "key": "stickers",
+    "group": "gallery",
+    "category": "Galleries & carousels",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Drag and rotate a set of printed stickers independently across a canvas.",
+    "reference": "Video-95291.mp4 · 6.53–7.83s · Kisscut",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Kisscut"
+    ]
+  },
+  {
+    "id": "motion-expanding-editorial-grid",
+    "title": "Expanding Editorial Grid",
+    "kind": "motion",
+    "key": "editorial",
+    "group": "gallery",
+    "category": "Galleries & carousels",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Expand a selected thumbnail from its grid cell to a reading view.",
+    "reference": "Video-70637.mp4 · 10.03–11.77s · peterbauman.art",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "peterbauman.art"
+    ]
+  },
+  {
+    "id": "motion-floating-image-cards",
+    "title": "Floating Image Cards",
+    "kind": "motion",
+    "key": "cards",
+    "group": "gallery",
+    "category": "Galleries & carousels",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Float offset sheets with staggered depth and subtle changes of tilt.",
+    "reference": "Video-13065.mp4 · 1.70–3.03s · mikes.cv",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "mikes.cv"
+    ]
+  },
+  {
+    "id": "motion-kinetic-typography",
+    "title": "Kinetic Typography",
+    "kind": "motion",
+    "key": "kinetic",
+    "group": "type",
+    "category": "Creative typography",
+    "source": "Reference videos",
+    "tech": "DOM + CSS",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Move large wordforms in counterpoint to a turning graphic.",
+    "reference": "Video-95291.mp4 · 3.33–5.23s · Juicylads",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Juicylads"
+    ]
+  },
+  {
+    "id": "motion-oversized-typography-animation",
+    "title": "Oversized Typography Animation",
+    "kind": "motion",
+    "key": "oversized",
+    "group": "type",
+    "category": "Creative typography",
+    "source": "Reference videos",
+    "tech": "DOM + CSS",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Slide large cropped letterforms behind a central media window.",
+    "reference": "Video-13065.mp4 · 3.03–4.77s · daddyyankee.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "daddyyankee.com"
+    ]
+  },
+  {
+    "id": "motion-scroll-text-fill",
+    "title": "Scroll Text Fill",
+    "kind": "motion",
+    "key": "fill",
+    "group": "type",
+    "category": "Creative typography",
+    "source": "Reference videos",
+    "tech": "DOM + CSS",
+    "interaction": "Scroll",
+    "difficulty": "Intermediate",
+    "desc": "Fill a paragraph word by word as progress advances.",
+    "reference": "Video-99221.mp4 · 5.90–7.67s · Scroll Text Fill",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Scroll Text Fill"
+    ]
+  },
+  {
+    "id": "motion-scroll-text-distortion",
+    "title": "Scroll Text Distortion",
+    "kind": "motion",
+    "key": "distort",
+    "group": "type",
+    "category": "Creative typography",
+    "source": "Reference videos",
+    "tech": "DOM + CSS",
+    "interaction": "Scroll",
+    "difficulty": "Intermediate",
+    "desc": "Bend individual glyphs around a moving wave controlled by scroll progress.",
+    "reference": "Video-99221.mp4 · 7.67–9.40s · Scroll Text Distortion",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Scroll Text Distortion"
+    ]
+  },
+  {
+    "id": "motion-wave-typography",
+    "title": "Wave Typography",
+    "kind": "motion",
+    "key": "wave",
+    "group": "type",
+    "category": "Creative typography",
+    "source": "Reference videos",
+    "tech": "DOM + CSS",
+    "interaction": "Scroll",
+    "difficulty": "Intermediate",
+    "desc": "Pass a sinusoidal wave across the baseline of a word.",
+    "reference": "Video-99221.mp4 · 7.67–9.40s · Scroll Text Distortion",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Scroll Text Distortion"
+    ]
+  },
+  {
+    "id": "motion-stretched-typography",
+    "title": "Stretched Typography",
+    "kind": "motion",
+    "key": "stretch",
+    "group": "type",
+    "category": "Creative typography",
+    "source": "Reference videos",
+    "tech": "DOM + CSS",
+    "interaction": "Scroll",
+    "difficulty": "Intermediate",
+    "desc": "Stretch a line vertically and horizontally while its baseline stays anchored.",
+    "reference": "Video-99221.mp4 · 7.67–9.40s · Scroll Text Distortion",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Scroll Text Distortion"
+    ]
+  },
+  {
+    "id": "motion-progressive-text-highlight",
+    "title": "Progressive Text Highlight",
+    "kind": "motion",
+    "key": "highlight",
+    "group": "type",
+    "category": "Creative typography",
+    "source": "Reference videos",
+    "tech": "DOM + CSS",
+    "interaction": "Scroll",
+    "difficulty": "Intermediate",
+    "desc": "Advance the ink highlight from one word to the next.",
+    "reference": "Video-99221.mp4 · 5.90–7.67s · Scroll Text Fill",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Scroll Text Fill"
+    ]
+  },
+  {
+    "id": "motion-stacked-typography-reveal",
+    "title": "Stacked Typography Reveal",
+    "kind": "motion",
+    "key": "stacked",
+    "group": "type",
+    "category": "Creative typography",
+    "source": "Reference videos",
+    "tech": "DOM + CSS",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Reveal three tightly stacked lines through separate clipping windows.",
+    "reference": "Video-13065.mp4 · 6.23–8.10s · nexplayground.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "nexplayground.com"
+    ]
+  },
+  {
+    "id": "motion-scroll-driven-storytelling",
+    "title": "Scroll-Driven Storytelling",
+    "kind": "motion",
+    "key": "story",
+    "group": "type",
+    "category": "Creative typography",
+    "source": "Reference videos",
+    "tech": "DOM + CSS",
+    "interaction": "Scroll",
+    "difficulty": "Intermediate",
+    "desc": "Advance through short editorial chapters, revealing a new line of copy at each stop.",
+    "reference": "Video-99221.mp4 · 5.90–7.67s · Scroll Text Fill",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Scroll Text Fill"
+    ]
+  },
+  {
+    "id": "motion-layered-typography-animation",
+    "title": "Layered Typography Animation",
+    "kind": "motion",
+    "key": "layered",
+    "group": "type",
+    "category": "Creative typography",
+    "source": "Reference videos",
+    "tech": "DOM + CSS",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Overlap two typographic planes and shift them at different speeds.",
+    "reference": "Video-13065.mp4 · 12.93–14.80s · michelangelus.studiogusto.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "michelangelus.studiogusto.com"
+    ]
+  },
+  {
+    "id": "motion-image-displacement-animation",
+    "title": "Image Displacement Animation",
+    "kind": "motion",
+    "key": "displacement",
+    "group": "field",
+    "category": "Shaders & particles",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Displace scanlines through a printed image based on a shifting noise field.",
+    "reference": "Video-13065.mp4 · 9.90–11.37s · madebyigor.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "madebyigor.com"
+    ]
+  },
+  {
+    "id": "motion-radial-blur-transition",
+    "title": "Radial Blur Transition",
+    "kind": "motion",
+    "key": "blur",
+    "group": "field",
+    "category": "Shaders & particles",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Accumulate enlarged image samples in a radial blur during the image swap.",
+    "reference": "Video-13065.mp4 · 9.90–11.37s · madebyigor.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "madebyigor.com"
+    ]
+  },
+  {
+    "id": "motion-water-ripple-distortion",
+    "title": "Water Ripple Distortion",
+    "kind": "motion",
+    "key": "ripple",
+    "group": "field",
+    "category": "Shaders & particles",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Warp the reflected image around concentric rings centered on an input point.",
+    "reference": "Video-70637.mp4 · 13.07–16.00s · lettra.dev",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "lettra.dev"
+    ]
+  },
+  {
+    "id": "motion-animated-water-caustics",
+    "title": "Animated Water Caustics",
+    "kind": "motion",
+    "key": "caustic",
+    "group": "field",
+    "category": "Shaders & particles",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Move intersecting bands of light across a green pool.",
+    "reference": "Video-70637.mp4 · 13.07–16.00s · lettra.dev",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "lettra.dev"
+    ]
+  },
+  {
+    "id": "motion-text-refraction-effect",
+    "title": "Text Refraction Effect",
+    "kind": "motion",
+    "key": "refraction",
+    "group": "field",
+    "category": "Shaders & particles",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Bend lettering beneath a surface so its strokes ripple with the water.",
+    "reference": "Video-70637.mp4 · 13.07–16.00s · lettra.dev",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "lettra.dev"
+    ]
+  },
+  {
+    "id": "motion-organic-surface-animation",
+    "title": "Organic Surface Animation",
+    "kind": "motion",
+    "key": "organic",
+    "group": "field",
+    "category": "Shaders & particles",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Slowly deform a fluid surface with overlapping sine fields.",
+    "reference": "Video-70637.mp4 · 13.07–16.00s · lettra.dev",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "lettra.dev"
+    ]
+  },
+  {
+    "id": "motion-point-cloud-portrait",
+    "title": "Point Cloud Portrait",
+    "kind": "motion",
+    "key": "portrait",
+    "group": "particles",
+    "category": "Shaders & particles",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Rotate a dense shell of dots whose brow, nose, cheeks and jaw describe a head.",
+    "reference": "Video-99221.mp4 · 13.83–16.77s · Interactive Character Sphere",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Interactive Character Sphere"
+    ]
+  },
+  {
+    "id": "motion-particle-dispersion",
+    "title": "Particle Dispersion",
+    "kind": "motion",
+    "key": "disperse",
+    "group": "particles",
+    "category": "Shaders & particles",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Push individual portrait samples away from their positions into a scattered cloud.",
+    "reference": "Video-99221.mp4 · 13.83–16.77s · Interactive Character Sphere",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Interactive Character Sphere"
+    ]
+  },
+  {
+    "id": "motion-particle-reconstruction",
+    "title": "Particle Reconstruction",
+    "kind": "motion",
+    "key": "rebuild",
+    "group": "particles",
+    "category": "Shaders & particles",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Draw scattered points toward stable sample positions until the portrait resolves.",
+    "reference": "Video-99221.mp4 · 13.83–16.77s · Interactive Character Sphere",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Interactive Character Sphere"
+    ]
+  },
+  {
+    "id": "motion-pixel-mosaic-animation",
+    "title": "Pixel Mosaic Animation",
+    "kind": "motion",
+    "key": "mosaic",
+    "group": "transition",
+    "category": "Shaders & particles",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Resolve a coarse tiled image into a detailed poster.",
+    "reference": "Video-99221.mp4 · 0.00–2.00s · Intro",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Intro"
+    ]
+  },
+  {
+    "id": "motion-dynamic-texture-mapping",
+    "title": "Dynamic Texture Mapping",
+    "kind": "motion",
+    "key": "texture",
+    "group": "space",
+    "category": "Shaders & particles",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Attach a moving printed label to the rotating faces of a package.",
+    "reference": "Video-95291.mp4 · 3.33–5.23s · Juicylads",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Juicylads"
+    ]
+  },
+  {
+    "id": "motion-floating-leaf-animation",
+    "title": "Floating Leaf Animation",
+    "kind": "motion",
+    "key": "leaves",
+    "group": "field",
+    "category": "Shaders & particles",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Float leaf shapes across the rippling water on different paths and speeds.",
+    "reference": "Video-70637.mp4 · 13.07–16.00s · lettra.dev",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "lettra.dev"
+    ]
+  },
+  {
+    "id": "motion-duotone-3d-rendering",
+    "title": "Duotone 3D Rendering",
+    "kind": "motion",
+    "key": "duotone",
+    "group": "space",
+    "category": "Shaders & particles",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Rotate an architectural model using two hues and depth-dependent shading.",
+    "reference": "Video-13065.mp4 · 12.93–14.80s · michelangelus.studiogusto.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "michelangelus.studiogusto.com"
+    ]
+  },
+  {
+    "id": "motion-grid-tile-reveal",
+    "title": "Grid Tile Reveal",
+    "kind": "motion",
+    "key": "tiles",
+    "group": "transition",
+    "category": "Transitions",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Open a field of rectangular tiles in a diagonal wave to uncover the next image.",
+    "reference": "Video-99221.mp4 · 0.00–2.00s · Intro",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Intro"
+    ]
+  },
+  {
+    "id": "motion-block-mask-transition",
+    "title": "Block Mask Transition",
+    "kind": "motion",
+    "key": "blocks",
+    "group": "transition",
+    "category": "Transitions",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Spread a stepped block mask from one edge of the composition to the other.",
+    "reference": "Video-99221.mp4 · 0.00–2.00s · Intro",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Intro"
+    ]
+  },
+  {
+    "id": "motion-radial-tunnel-zoom",
+    "title": "Radial Tunnel Zoom",
+    "kind": "motion",
+    "key": "tunnel",
+    "group": "transition",
+    "category": "Transitions",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Scale nested rectangular frames through the viewer along a central axis.",
+    "reference": "Video-13065.mp4 · 0.00–1.70s · Quang Dinh",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Quang Dinh"
+    ]
+  },
+  {
+    "id": "motion-eye-portal-transition",
+    "title": "Eye Portal Transition",
+    "kind": "motion",
+    "key": "eye",
+    "group": "transition",
+    "category": "Transitions",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Enlarge an illustrated eye until the pupil becomes the next scene.",
+    "reference": "Video-13065.mp4 · 8.10–9.90s · thewhoopsies.co.uk",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "thewhoopsies.co.uk"
+    ]
+  },
+  {
+    "id": "motion-infinite-zoom-transition",
+    "title": "Infinite Zoom Transition",
+    "kind": "motion",
+    "key": "zoom",
+    "group": "transition",
+    "category": "Transitions",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Pass through repeated inset images on a continuous logarithmic zoom.",
+    "reference": "Video-13065.mp4 · 0.00–1.70s · Quang Dinh",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Quang Dinh"
+    ]
+  },
+  {
+    "id": "motion-fullscreen-to-card-transition",
+    "title": "Fullscreen-to-Card Transition",
+    "kind": "motion",
+    "key": "fullcard",
+    "group": "transition",
+    "category": "Transitions",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Shrink full-bleed media into a bordered card with the same image crop.",
+    "reference": "Video-13065.mp4 · 3.03–4.77s · daddyyankee.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "daddyyankee.com"
+    ]
+  },
+  {
+    "id": "motion-shared-element-layout-transition",
+    "title": "Shared Element Layout Transition",
+    "kind": "motion",
+    "key": "shared",
+    "group": "transition",
+    "category": "Transitions",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Interpolate position, scale and corner radius between a thumbnail and an expanded frame.",
+    "reference": "Video-13065.mp4 · 3.03–4.77s · daddyyankee.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "daddyyankee.com"
+    ]
+  },
+  {
+    "id": "motion-image-mask-reveal",
+    "title": "Image Mask Reveal",
+    "kind": "motion",
+    "key": "mask",
+    "group": "transition",
+    "category": "Transitions",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Reveal a second print through a moving clipping boundary.",
+    "reference": "Video-95291.mp4 · 1.93–3.33s · Lottie",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Lottie"
+    ]
+  },
+  {
+    "id": "motion-layered-image-transition",
+    "title": "Layered Image Transition",
+    "kind": "motion",
+    "key": "layers",
+    "group": "transition",
+    "category": "Transitions",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Stagger overlapping image slices to introduce the next image.",
+    "reference": "Video-13065.mp4 · 9.90–11.37s · madebyigor.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "madebyigor.com"
+    ]
+  },
+  {
+    "id": "motion-dynamic-color-theme-transition",
+    "title": "Dynamic Color Theme Transition",
+    "kind": "motion",
+    "key": "theme",
+    "group": "transition",
+    "category": "Transitions",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Blend the background and foreground palette as a new project becomes active.",
+    "reference": "Video-13065.mp4 · 4.77–6.23s · auge-xp.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "auge-xp.com"
+    ]
+  },
+  {
+    "id": "motion-3d-card-flip",
+    "title": "3D Card Flip",
+    "kind": "motion",
+    "key": "flip",
+    "group": "gallery",
+    "category": "Transitions",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Flip a print around its vertical axis to show a different back face.",
+    "reference": "Video-70637.mp4 · 6.63–8.30s · thomasgertenbach.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "thomasgertenbach.com"
+    ]
+  },
+  {
+    "id": "motion-3d-perspective-tilt",
+    "title": "3D Perspective Tilt",
+    "kind": "motion",
+    "key": "tilt",
+    "group": "gallery",
+    "category": "Transitions",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Tilt a single sheet toward pointer or keyboard input around a fixed center.",
+    "reference": "Video-13065.mp4 · 1.70–3.03s · mikes.cv",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "mikes.cv"
+    ]
+  },
+  {
+    "id": "motion-staggered-card-animation",
+    "title": "Staggered Card Animation",
+    "kind": "motion",
+    "key": "stagger",
+    "group": "gallery",
+    "category": "Transitions",
+    "source": "Reference videos",
+    "tech": "CSS 3D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Delay successive cards as they rise into a stack.",
+    "reference": "Video-13065.mp4 · 1.70–3.03s · mikes.cv",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "mikes.cv"
+    ]
+  },
+  {
+    "id": "motion-animated-sunburst",
+    "title": "Animated Sunburst",
+    "kind": "motion",
+    "key": "sunburst",
+    "group": "transition",
+    "category": "Transitions",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Rotate alternating wedges behind the central mark.",
+    "reference": "Video-13065.mp4 · 0.00–1.70s · Quang Dinh",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Quang Dinh"
+    ]
+  },
+  {
+    "id": "motion-logo-scale-reveal",
+    "title": "Logo Scale Reveal",
+    "kind": "motion",
+    "key": "logo",
+    "group": "transition",
+    "category": "Transitions",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Scale a centered mark from a small inset until it dominates the frame.",
+    "reference": "Video-13065.mp4 · 0.00–1.70s · Quang Dinh",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Quang Dinh"
+    ]
+  },
+  {
+    "id": "motion-3d-page-curl",
+    "title": "3D Page Curl",
+    "kind": "motion",
+    "key": "curl",
+    "group": "book",
+    "category": "Interactive objects",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Bend the moving sheet through a curved fold, with a traveling highlight and underside.",
+    "reference": "Video-95291.mp4 · 5.23–6.53s · KalemNotebook",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "KalemNotebook"
+    ]
+  },
+  {
+    "id": "motion-scroll-driven-notebook-animation",
+    "title": "Scroll-Driven Notebook Animation",
+    "kind": "motion",
+    "key": "notebook",
+    "group": "book",
+    "category": "Interactive objects",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Scroll",
+    "difficulty": "Advanced",
+    "desc": "Scrub an open notebook from one spread to the next.",
+    "reference": "Video-95291.mp4 · 5.23–6.53s · KalemNotebook",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "KalemNotebook"
+    ]
+  },
+  {
+    "id": "motion-realistic-page-flip",
+    "title": "Realistic Page Flip",
+    "kind": "motion",
+    "key": "flip",
+    "group": "book",
+    "category": "Interactive objects",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Turn one page across a central binding, moving its shadow onto the facing page.",
+    "reference": "Video-95291.mp4 · 5.23–6.53s · KalemNotebook",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "KalemNotebook"
+    ]
+  },
+  {
+    "id": "motion-interactive-exploded-view",
+    "title": "Interactive Exploded View",
+    "kind": "motion",
+    "key": "exploded",
+    "group": "cutout",
+    "category": "Interactive objects",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Separate the hat, face, glasses and base in a vertical stagger.",
+    "reference": "Video-99221.mp4 · 9.40–11.60s · Interactive Head Reveal",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Interactive Head Reveal"
+    ]
+  },
+  {
+    "id": "motion-interactive-head-reveal",
+    "title": "Interactive Head Reveal",
+    "kind": "motion",
+    "key": "head",
+    "group": "cutout",
+    "category": "Interactive objects",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Pull apart a drawn head in horizontal bands while retaining vertical alignment.",
+    "reference": "Video-99221.mp4 · 9.40–11.60s · Interactive Head Reveal",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Interactive Head Reveal"
+    ]
+  },
+  {
+    "id": "motion-retro-crt-computer-showcase",
+    "title": "Retro CRT Computer Showcase",
+    "kind": "motion",
+    "key": "crt",
+    "group": "cutout",
+    "category": "Interactive objects",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Switch the picture inside a thick CRT bezel and update its adjacent project detail.",
+    "reference": "Video-99221.mp4 · 11.60–13.83s · Retro Computer Showcase",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Retro Computer Showcase"
+    ]
+  },
+  {
+    "id": "motion-screen-within-screen-transition",
+    "title": "Screen-within-Screen Transition",
+    "kind": "motion",
+    "key": "screen",
+    "group": "cutout",
+    "category": "Interactive objects",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Move into a cathode-ray screen and reveal a second scene inside it.",
+    "reference": "Video-70637.mp4 · 11.77–13.07s · digitalpanda.com",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "digitalpanda.com"
+    ]
+  },
+  {
+    "id": "motion-character-sprite-animation",
+    "title": "Character Sprite Animation",
+    "kind": "motion",
+    "key": "sprite",
+    "group": "cutout",
+    "category": "Interactive objects",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Cycle discrete character poses with stepped timing.",
+    "reference": "Video-99221.mp4 · 0.00–2.00s · Intro",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Intro"
+    ]
+  },
+  {
+    "id": "motion-paper-cut-environment",
+    "title": "Paper-Cut Environment",
+    "kind": "motion",
+    "key": "paper",
+    "group": "cutout",
+    "category": "Interactive objects",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Intermediate",
+    "desc": "Layer paper silhouettes and shift their offsets to reveal depth.",
+    "reference": "Video-70637.mp4 · 8.30–10.03s · Cartier Into the Wild",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Cartier Into the Wild"
+    ]
+  },
+  {
+    "id": "motion-interactive-character-sphere",
+    "title": "Interactive Character Sphere",
+    "kind": "motion",
+    "key": "sphere",
+    "group": "particles",
+    "category": "Interactive objects",
+    "source": "Reference videos",
+    "tech": "Canvas 2D",
+    "interaction": "Drag / keys",
+    "difficulty": "Advanced",
+    "desc": "Rotate a head-shaped point cloud and sweep between the assembled and exploded form.",
+    "reference": "Video-99221.mp4 · 13.83–16.77s · Interactive Character Sphere",
+    "license": "Original Playbook study and artwork",
+    "aliases": [
+      "Interactive Character Sphere"
+    ]
+  }
+]
