@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Playbook browser verification</title><h1>Playbook browser verification</h1><p id="report" role="status">Preparing</p><pre id="errors"></pre><iframe id="test" style="width:375px;height:265px"></iframe><script type="module">
+import {compose,defaults,makePrompt} from './lab/documents.js';
+const items=await fetch('./lab/catalog.json').then(r=>r.json()),output=document.getElementById('report'),log=document.getElementById('errors'),frame=document.getElementById('test');
+const tests=items.flatMap(e=>(e.modes||[{value:''}]).map(m=>[e,m.value]));
+let count=0,fail=0,interactive=0;
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+for(const [entry,mode] of tests){let url;
+ try{
+  const result=await compose(entry,defaults,mode);if(!result.html.includes('window.playbookSettings')||!result.files[result.first])throw Error('Missing export or source');
+  if(!makePrompt(entry,defaults,'Codex',mode).includes(entry.title))throw Error('Missing prompt title');
+  const errors=[];const ready=new Promise((resolve,reject)=>{const timer=setTimeout(()=>reject(Error('Load timed out')),10000);frame.onload=()=>{clearTimeout(timer);resolve()}});
+  const trap='<script>window.__testErrors=[];window.addEventListener("error",e=>window.__testErrors.push(e.message));window.addEventListener("unhandledrejection",e=>window.__testErrors.push(String(e.reason)));<'+ '/script>';
+  url=URL.createObjectURL(new Blob([result.html.replace('<head>','<head>'+trap)],{type:'text/html'}));frame.src=url;await ready;await sleep(entry.kind==='dither'?140:42);
+  const d=frame.contentDocument,w=frame.contentWindow;
+  if(!d||!w||d.body.childElementCount<2)throw Error('Empty document');
+  if(entry.kind==='dither'&&!d.querySelector('#example')?.childElementCount)throw Error('React example failed to mount');
+  if(entry.kind==='motion'&&!d.querySelector('#demo canvas,#demo button,#demo p,#demo strong,#demo b'))throw Error('Motion renderer is empty');
+  if(entry.kind==='section'&&!d.querySelector('#demo canvas,.section-demo header'))throw Error('Section renderer is empty');
+  if(entry.kind==='legacy'&&mode!=='note'&&!d.querySelector('.st,.stage')?.childElementCount)throw Error('Legacy stage is empty');
+  if(d.documentElement.scrollWidth>d.documentElement.clientWidth+2)throw Error('Horizontal overflow '+d.documentElement.scrollWidth);
+  if(entry.kind==='section'&&(d.querySelector('[data-action=read]')||d.querySelector('summary'))){const b=d.querySelector('[data-action=read],summary');b.click();interactive++}
+  if(entry.interaction==='Scroll')w.scrollTo(0,75);
+  if(entry.kind==='motion')d.getElementById('demo').dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowRight',bubbles:true}));
+  w.playbookPause(true);w.playbookPause(false);
+  await sleep(10);errors.push(...w.__testErrors);if(errors.length)throw Error([...new Set(errors)].join(' / '));
+ }catch(e){fail++;log.textContent+=entry.id+' '+mode+' — '+e.message+'\n'}
+ count++;output.textContent=count+' / '+tests.length+' · '+fail+' failures · '+interactive+' section actions';frame.removeAttribute('src');if(url)URL.revokeObjectURL(url);
+}
+output.textContent+=' · COMPLETE';frame.remove();
+</script></html>
