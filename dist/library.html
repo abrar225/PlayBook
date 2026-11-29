@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fdfdfc"><title>Component Library · Motion Playbook</title><link rel="stylesheet" href="lab/library.css"></head>
+<body>
+<header class="mast"><a href="./" class="brand" aria-label="Playbook field guide"><span class="mark" aria-hidden="true">∿</span>Playbook</a><span class="crumb">/</span><span>Component library</span><a class="guide" href="./">Field guide ↗</a></header>
+<main class="workbench"><aside class="directory"><h1>Component library<span>.</span></h1>
+<label class="searchbox"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="Find an effect or section" aria-label="Search the component library"></label>
+<div class="facet"><label for="source">Collection</label><select id="source"><option value="">All collections</option></select></div>
+<details class="filters"><summary>More filters</summary><div id="filters"></div></details>
+<div class="list-meta"><span id="count" aria-live="polite"></span><button id="clear" type="button" hidden>Clear filters</button></div>
+<div id="list" aria-label="Component results"></div><div class="pages"><button id="previous" aria-label="Previous results">←</button><span id="page"></span><button id="next" aria-label="Next results">→</button></div></aside>
+<section class="detail" aria-labelledby="title"><div id="detail-head"><div id="source-name" class="kicker"></div><h2 id="title">Loading library…</h2><p id="description"></p></div>
+<div id="viewport"><div class="stagebar"><div class="widths" role="group" aria-label="Preview width"><button data-width="100%" aria-pressed="true">Desktop</button><button data-width="768px" aria-pressed="false">Tablet</button><button data-width="375px" aria-pressed="false">Mobile</button></div><button id="fullscreen">Fullscreen ↗</button></div>
+<div class="stagewell"><iframe id="frame" title="Live component preview" allow="microphone; fullscreen"></iframe></div>
+<div class="under"><span id="instruction"></span><div><button id="pause">Pause</button><button id="replay">Replay ↻</button></div></div></div>
+<nav class="panels" aria-label="Component tools"><button data-panel="playground" aria-pressed="true">Playground</button><button data-panel="prompt">Prompt</button><button data-panel="code">Code</button><button data-panel="docs">Documentation</button></nav>
+<div id="panel"></div><p role="status" id="feedback"></p>
+</section></main><script type="module" src="lab/library.js"></script></body></html>
