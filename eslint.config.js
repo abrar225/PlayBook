@@ -1,0 +1,1 @@
+export default [{files:["dist/lab/*.js","dist/lab/recipes/*.js","src/*-boot.js","scripts/*.mjs"],languageOptions:{ecmaVersion:2024,sourceType:"module"},rules:{"no-dupe-args":"error","no-dupe-keys":"error","no-unreachable":"error","valid-typeof":"error"}}];
