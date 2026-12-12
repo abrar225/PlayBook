@@ -1,4 +1,6 @@
-# Motion Playbook
+<img src=".github/project-cover.svg" width="100%" alt="Motion Playbook · Study motion patterns and trace them to source code.">
+
+[Live guide](https://knackhound.online/playbook) · [Registry](src/registry.ts) · [Renderers](dist/lab/recipes/)
 
 [Explore the interactive guide](https://knackhound.online/playbook) · [Component registry](src/registry.ts)
 
