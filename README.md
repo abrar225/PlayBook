@@ -1,5 +1,7 @@
 # Motion Playbook
 
+[Explore the interactive guide](https://knackhound.online/playbook) · [Component registry](src/registry.ts)
+
 The field guide preserves its original 165 IDs, category anchors, variations and shortlist. Open **Component library** to browse all 346 entries, including 77 video classifications, 63 dithercn examples and 41 original studies of free Oversight sections. Related classifications share a renderer. The documentation panel identifies the reference and implementation for each entry.
 
 ## Run and build
